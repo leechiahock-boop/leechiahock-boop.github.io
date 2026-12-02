@@ -11,6 +11,7 @@ body {
     background-color: black;
     display: flex;
     position: relative;
+    justify-content: space-between;
 }
 
 .logo {
@@ -33,6 +34,7 @@ body {
     top: 30px;
     position: absolute;
     align-items: center;
+    justify-content: center;
 }
 
 .menu a {
